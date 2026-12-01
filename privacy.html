@@ -30,7 +30,7 @@
 <ul>
 <li><strong>الحجوزات:</strong> المخبز، والتاريخ، ورقم الدفعة، والحالة (في الدور، نودي، مستلم)، والتأجيل، ووقت مسح رمز الاستلام.</li>
 <li><strong>المدفوعات:</strong> المبلغ، وطريقة الدفع (جوال باي أو نقدًا)، والحالة، ورقم مرجع العملية من جوال باي، والوقت. لا نرى رصيد محفظتك، ولا نخزّن رمزها السري ولا أي رمز تأكيد دفع: يذهب رمز التأكيد إلى جوال باي مباشرة.</li>
-<li><strong>التحقق من رقم المحفظة:</strong> نرسل رمزًا برسالة نصية إلى رقمك ونسجّل نتيجة التحقق.</li>
+<li><strong>التحقق من رقم المحفظة:</strong> يتحقق فريقنا يدويًا من أن الرقم لك، بالتواصل معك عليه، ونسجّل نتيجة التحقق.</li>
 <li><strong>الإشعارات:</strong> رمز جهازك من Firebase لإرسال الإشعارات، وسجل الإشعارات المرسلة إليك داخل التطبيق.</li>
 <li><strong>بيانات الأمان:</strong> عنوان IP ومحاولات الدخول الخاطئة، لإيقاف التخمين وقفل الحساب مؤقتًا بعد 5 محاولات خاطئة، وسجلات الخادم المعتادة.</li>
 </ul>
@@ -55,7 +55,6 @@
   <ul>
   <li><strong>Supabase, Inc.</strong>: استضافة قاعدة البيانات والخوادم وتسجيل الدخول. البيانات مخزّنة في الاتحاد الأوروبي (فرانكفورت، ألمانيا).</li>
   <li><strong>Google (Firebase Cloud Messaging)</strong>: إيصال الإشعارات إلى جهازك.</li>
-  <li><strong>[SMS_PROVIDER]</strong>: إرسال رمز التحقق برسالة نصية.</li>
   <li><strong>WhatsApp (Meta)</strong>: فقط إذا اخترت مراسلة الدعم عبر واتساب.</li>
   </ul>
 </li>
@@ -78,7 +77,7 @@
 <h2 id="ar-retention">7. مدة الاحتفاظ</h2>
 <ul>
 <li><strong>بيانات الحساب والحجوزات والإشعارات ورموز الأجهزة:</strong> ما دام حسابك قائمًا، وتُحذف عند حذفه.</li>
-<li><strong>سجلات المدفوعات:</strong> نحتفظ بها <strong>[PAYMENT_RETENTION_YEARS]</strong> سنوات بعد العملية كما تفرض قوانين المدفوعات الإلكترونية، حتى بعد حذف الحساب، ثم نحذفها. لا تُستخدم لأي غرض آخر.</li>
+<li><strong>سجلات المدفوعات:</strong> نحتفظ بها <strong>7</strong> سنوات بعد العملية كما تفرض قوانين المدفوعات الإلكترونية، حتى بعد حذف الحساب، ثم نحذفها. لا تُستخدم لأي غرض آخر.</li>
 <li><strong>بيانات الأمان (عناوين IP ومحاولات الدخول):</strong> لفترة قصيرة تكفي لمنع التخمين، ثم تُحذف.</li>
 <li><strong>النسخ الاحتياطية:</strong> تُستبدل تلقائيًا خلال 30 يومًا كحد أقصى.</li>
 </ul>
@@ -120,7 +119,7 @@
 <ul>
 <li><strong>Bookings:</strong> bakery, date, batch number, status (waiting, called, collected), postponement, and the time your pickup code was scanned.</li>
 <li><strong>Payments:</strong> amount, method (Jawwal Pay or cash), status, the Jawwal Pay transaction reference, and time. We never see your wallet balance, and never store your wallet PIN or any payment confirmation code: the confirmation goes to Jawwal Pay.</li>
-<li><strong>Wallet number verification:</strong> we text a code to your number and record whether verification succeeded.</li>
+<li><strong>Wallet number verification:</strong> our team checks by hand that the number is yours, by contacting you on it, and records the result.</li>
 <li><strong>Notifications:</strong> your Firebase device token for push notifications, and the in-app list of notifications sent to you.</li>
 <li><strong>Security data:</strong> IP address and failed sign-in attempts, used to stop PIN guessing and to lock an account for a short time after 5 wrong attempts, plus standard server logs.</li>
 </ul>
@@ -145,7 +144,6 @@
   <ul>
   <li><strong>Supabase, Inc.</strong>: database, server and sign-in hosting. Data is stored in the European Union (Frankfurt, Germany).</li>
   <li><strong>Google (Firebase Cloud Messaging)</strong>: delivers push notifications to your device.</li>
-  <li><strong>[SMS_PROVIDER]</strong>: sends verification codes by text message.</li>
   <li><strong>WhatsApp (Meta)</strong>: only if you choose to contact support on WhatsApp.</li>
   </ul>
 </li>
@@ -168,7 +166,7 @@
 <h2 id="en-retention">7. How long we keep data</h2>
 <ul>
 <li><strong>Account data, bookings, notifications and device tokens:</strong> while your account exists; deleted when it is deleted.</li>
-<li><strong>Payment records:</strong> kept for <strong>[PAYMENT_RETENTION_YEARS]</strong> years after the transaction, as electronic-payment rules require, even after account deletion, then deleted. They are used for nothing else.</li>
+<li><strong>Payment records:</strong> kept for <strong>7</strong> years after the transaction, as electronic-payment rules require, even after account deletion, then deleted. They are used for nothing else.</li>
 <li><strong>Security data (IP addresses and sign-in attempts):</strong> only as long as needed to stop guessing, then deleted.</li>
 <li><strong>Backups:</strong> rotate out within 30 days at most.</li>
 </ul>
